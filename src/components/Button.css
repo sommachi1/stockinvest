@@ -1,0 +1,41 @@
+.custom-btn {
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.custom-btn.primary {
+  background-color: #0d47a1;
+  color: white;
+  border: none;
+}
+
+.custom-btn.primary:hover {
+  background-color: #093170;
+}
+
+/* Secondary Button */
+.custom-btn.secondary {
+  background-color: white;
+  color: #0d47a1;
+  border: 2px solid #0d47a1;
+}
+
+.custom-btn.secondary:hover {
+  background-color: #e3f2fd;
+}
+
+/* Ghost Button (Login) */
+.custom-btn.ghost {
+  background: none;
+  color: #0d47a1;
+  border: 2px solid transparent;
+}
+
+.custom-btn.ghost:hover {
+  border-color: #0d47a1;
+}

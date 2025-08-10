@@ -1,0 +1,116 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(26, 26, 46, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar-button {
+  background: none;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #3b82f6;
+}
+
+.uk-flag {
+  width: 24px;
+  height: 16px;
+  background: linear-gradient(45deg, #1e40af 30%, #ffffff 30%, #ffffff 70%, #dc2626 70%);
+  border-radius: 2px;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  background: #3b82f6;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-bars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+
+.logo-bar {
+  width: 4px;
+  height: 16px;
+  background: #ffffff;
+  border-radius: 2px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.login-btn {
+  background: none;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.login-btn:hover {
+  color: #3b82f6;
+}
+
+.register-btn {
+  background: #3b82f6;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.register-btn:hover {
+  background: #2563eb;
+}
+
+/* Responsive design for navbar */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 16px;
+  }
+  
+  .navbar-left .uk-flag,
+  .navbar-left .navbar-button:not(:first-child) {
+    display: none;
+  }
+}

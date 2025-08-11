@@ -1,0 +1,317 @@
+/* Hamburger Menu CSS */
+.hamburger-container {
+  position: relative;
+}
+
+/* Hamburger Button */
+.hamburger-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px;
+  z-index: 1001;
+  position: relative;
+}
+
+.hamburger-line {
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+
+.hamburger-line.active:nth-child(1) {
+  transform: rotate(45deg) translate(8px, 8px);
+}
+
+.hamburger-line.active:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-line.active:nth-child(3) {
+  transform: rotate(-45deg) translate(8px, -8px);
+}
+
+/* Menu Overlay */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #4A90E2 0%, #357ABD 50%, #2E6BA8 100%);
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 1000;
+  overflow-y: auto;
+  padding: 20px 40px;
+  box-sizing: border-box;
+}
+
+.menu-overlay.active {
+  transform: translateX(0);
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.close-btn:hover {
+  opacity: 1;
+}
+
+/* Logo */
+.menu-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 60px 0 80px 0;
+  gap: 10px;
+}
+
+.logo-icon {
+  background: white;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chart-bars {
+  display: flex;
+  align-items: end;
+  gap: 2px;
+  width: 20px;
+  height: 15px;
+}
+
+.bar {
+  width: 3px;
+  background: #4A90E2;
+  border-radius: 1px;
+}
+
+.bar1 {
+  height: 8px;
+}
+
+.bar2 {
+  height: 15px;
+}
+
+.bar3 {
+  height: 12px;
+}
+
+.logo-text {
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+/* Menu Items */
+.menu-items {
+  margin-bottom: 60px;
+}
+
+.menu-item {
+  margin-bottom: 20px;
+}
+
+.menu-item-title {
+  color: white;
+  font-size: 48px;
+  font-weight: 300;
+  margin-bottom: 15px;
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 10px;
+}
+
+.menu-item-title:hover {
+  opacity: 1;
+}
+
+.expand-arrow {
+  font-size: 20px;
+  transition: transform 0.3s ease;
+  opacity: 0.7;
+}
+
+.expand-arrow.expanded {
+  transform: rotate(180deg);
+}
+
+/* Submenu */
+.submenu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  opacity: 0;
+  margin-left: 20px;
+}
+
+.submenu.expanded {
+  max-height: 500px;
+  opacity: 1;
+}
+
+.submenu-item {
+  color: white;
+  font-size: 20px;
+  font-weight: 300;
+  margin-bottom: 20px;
+  opacity: 0.8;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  padding: 5px 0;
+}
+
+.submenu-item:hover {
+  opacity: 1;
+  transform: translateX(10px);
+}
+
+.submenu-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Payment Icons */
+.payment-icons {
+  position: absolute;
+  bottom: 30px;
+  left: 40px;
+  right: 40px;
+}
+
+.verified-text {
+  color: white;
+  font-size: 14px;
+  opacity: 0.7;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.payment-methods {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+}
+
+.payment-icon {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.2s ease;
+}
+
+.payment-icon:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+.payment-icon.visa {
+  background: rgba(21, 101, 192, 0.8);
+}
+
+.payment-icon.mastercard {
+  background: rgba(235, 0, 40, 0.8);
+  font-size: 10px;
+}
+
+.payment-icon.ssl {
+  background: rgba(0, 128, 0, 0.8);
+}
+
+.payment-icon.secure-3d {
+  background: rgba(0, 123, 191, 0.8);
+  font-size: 10px;
+}
+
+.payment-icon.paypass {
+  background: rgba(255, 82, 0, 0.8);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .menu-overlay {
+    padding: 20px 25px;
+  }
+  
+  .close-btn {
+    left: 25px;
+  }
+  
+  .menu-logo {
+    margin: 40px 0 60px 0;
+  }
+  
+  .logo-text {
+    font-size: 20px;
+  }
+  
+  .menu-item-title {
+    font-size: 36px;
+  }
+  
+  .submenu-item {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  .payment-icons {
+    left: 25px;
+    right: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu-item-title {
+    font-size: 28px;
+  }
+  
+  .submenu-item {
+    font-size: 16px;
+  }
+  
+  .payment-methods {
+    gap: 10px;
+  }
+  
+  .payment-icon {
+    padding: 6px 10px;
+    font-size: 10px;
+  }
+}

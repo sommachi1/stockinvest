@@ -1,5 +1,6 @@
 .hero {
-  width: 123%;
+  width: 124.5%;
+  height: 100vh;
   position: relative;
   overflow: hidden;
   background-color: #1b324f;
@@ -8,11 +9,14 @@
 
 .hero-container {
 width: 100%;
-  padding: 80px 24px;
+height: 100%;
+  padding: px px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 110px;
   align-items: center;
+  justify-content: center;
+  margin: 0 15px;
 }
 
 .hero-content {
@@ -23,7 +27,7 @@ width: 100%;
   font-size: 4rem;
   font-weight: 400;
   line-height: 1.1;
-  margin-bottom: 24px;
+  margin-bottom: 35px;
 }
 
 .hero-title .highlight {
@@ -40,41 +44,55 @@ width: 100%;
 
 .brand-logos {
   display: flex;
-  align-items: center;
-  gap: 16px;
-  flex-wrap: wrap;
-  margin-bottom: 32px;
+  gap: 16px; /* no gap so they pack together */
+  margin-bottom: 20px;
+  z-index: 2;
+  /* flex-direction: row; */
 }
 
-.brand-logo {
-  width: 48px;
-  height: 48px;
+.De_logos {
+  margin-right: -10px;
+  flex-direction: row;
+  display: flex;
+}
+
+.logo-circle {
+  width: 50px;
+  height: 50px;
   border-radius: 50%;
   display: flex;
-  align-items: center;
   justify-content: center;
-  color: #ffffff;
-  font-weight: 700;
-  font-size: 14px;
-  cursor: pointer;
-  transition: transform 0.3s ease;
+  align-items: center;
+  color: white;
+  font-size: 20px;
 }
 
-.brand-logo:hover {
-  transform: scale(1.1);
+.facebook {
+  background-color: #3b5998;
 }
 
-.brand-logo.facebook { background: #1877f2; }
-.brand-logo.mcdonalds { background: #ffc72c; }
-.brand-logo.tesla { background: #dc2626; }
-.brand-logo.google { background: #34a853; }
-.brand-logo.apple { background: #1f2937; }
+.twitter {
+  background-color: #1da1f2;
+}
+
+.instagram {
+  background-color: #e1306c;
+}
+
+.linkedin {
+  background-color: #0077b5;
+}
+
+.youtube {
+  background-color: #ff0000;
+}
 
 .assets-badge {
   background: rgba(255, 255, 255, 0.1);
-  padding: 8px 16px;
+  padding: 12px 16px;
   border-radius: 20px;
-  font-size: 14px;
+  align-self: center;
+  font-size: 16px;
   font-weight: 500;
 }
 
@@ -114,6 +132,8 @@ width: 100%;
   border-radius: 16px;
   font-weight: 500;
   font-size: 18px;
+  z-index: 2; 
+  
   cursor: pointer;
   transition: all 0.3s ease;
   animation: float 3s ease-in-out infinite;
@@ -132,12 +152,13 @@ width: 100%;
 .investment-category:nth-child(5) { top: 450px; left: 50%; animation-delay: 0.8s; }
 
 .img-c{
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+ width: 100%;
+  height: 120%;
+  object-fit: cover; 
   position: absolute;
   top: 0;
   left: 0;
+  z-index: 1; 
 }
 
 
